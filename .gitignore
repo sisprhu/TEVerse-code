@@ -1,0 +1,48 @@
+__pycache__/
+*.py[cod]
+.pixi/
+.Rhistory
+.RData
+
+# Local working records and source-audit files
+/work_logs/
+/SOURCE_MANIFEST.tsv
+/PARAMETERS.tsv
+/source_checksums.sha256
+/manifest/
+/manifests/
+/*manifest*
+/*MANIFEST*
+
+# Local agent configuration and credentials
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+
+# Editor caches and generated analysis outputs
+.ipynb_checkpoints/
+.DS_Store
+*.out
+*.err
+*.log
+/outputs/
+/results/
+/cache/
+/tmp/
+*.h5ad
+*.h5mu
+*.h5ads
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+*.rds
+*.RDS
+*.rda
+
+# User-supplied data and metadata are not part of the code examples.
+/inputs/
+*.pkl
+*.pickle
